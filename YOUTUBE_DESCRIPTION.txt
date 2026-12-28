@@ -1,0 +1,11 @@
+TITLE: Divorce Counts by Country: 1948 - September 2026 | 3D Bar Chart Race
+
+72 seconds of history in numbers. Top 12 within a selected sample of 18 countries. Annual divorce counts, not a lifetime divorce probability.
+
+~ means interpolation; archive labels identify carried-forward observations. The September 2026 endpoint does not represent measured 2026 totals. Final observation years and national coverage differ. US and China source breaks affect comparability. See README.md and SOURCES.md for methods and links.
+
+Sources: United Nations Statistics Division / UNdata POP table 16; CDC/NCHS; Rosstat; China News Service reporting the MCA 2024 bulletin. Full URLs in SOURCES.md.
+
+Music: original procedural score, dedicated under CC0 1.0 Universal. No external samples.
+
+#DivorceStatistics #History #BarChartRace #DataVisualization #Shorts
